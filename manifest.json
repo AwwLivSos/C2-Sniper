@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Snajper odabira za c2",
+  "version": "1.2",
+  "description": "Automatski bira i refresha odabir na c2, uz postavljanje target vrijednosti",
+  "content_scripts": [
+    {
+      "matches": ["*://c2.etf.unsa.ba/mod/choice/view.php*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
